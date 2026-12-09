@@ -1,22 +1,21 @@
 #!/bin/bash
 # Instala o servidor do Paintball Arena numa VPS Ubuntu (22.04 ou mais novo; testado para 26.04 na Hostinger).
-# Uso (na VPS, como root):   bash instalar_servidor.sh
+# Uso (na VPS, como root): bash instalar_servidor.sh
 # Precisa do arquivo paintball_servidor.zip na mesma pasta.
 set -e
 GODOT_VER="4.7.2"
 DIR="/opt/paintball"
 GODOT_DIR="/opt/godot"
-DATA="/var/lib/paintball"      # CONTAS dos jogadores: fica fora da pasta do jogo (não some ao atualizar)
+DATA="/var/lib/paintball"   # CONTAS dos jogadores: fica fora da pasta do jogo (não some ao atualizar)
 case "$(uname -m)" in
-  x86_64)  GODOT_ARCH="x86_64" ;;
-  aarch64) GODOT_ARCH="arm64" ;;    # Oracle Ampere (ARM)
+  x86_64) GODOT_ARCH="x86_64" ;;
+  aarch64) GODOT_ARCH="arm64" ;;   # Oracle Ampere (ARM)
   *) echo "Processador não suportado: $(uname -m)"; exit 1 ;;
 esac
 GODOT_BIN="$GODOT_DIR/Godot_v${GODOT_VER}-stable_linux.${GODOT_ARCH}"
-MAPA="${MAPA:-vila}"          # mapa da CAPTURA DA BANDEIRA: vila, aeroporto, gruta ou deserto (ex.: MAPA=gruta bash instalar_servidor.sh)
-MAPA_DOM="${MAPA_DOM:-deserto}"   # mapa da DOMINAÇÃO (ex.: MAPA_DOM=vila bash instalar_servidor.sh)
-TIME_DOM="${TIME_DOM:-5}"     # jogadores por time na Dominação (5 = 5x5)
-
+MAPA="${MAPA:-vila}"            # mapa da CAPTURA DA BANDEIRA: vila, aeroporto, gruta ou deserto (ex.: MAPA=gruta bash instalar_servidor.sh)
+MAPA_DOM="${MAPA_DOM:-deserto}" # mapa da DOMINAÇÃO (ex.: MAPA_DOM=vila bash instalar_servidor.sh)
+TIME_DOM="${TIME_DOM:-5}"       # jogadores por time na Dominação (5 = 5x5)
 cd "$(dirname "$0")"
 if [ ! -f paintball_servidor.zip ]; then
   echo "ERRO: coloque o paintball_servidor.zip na mesma pasta deste script."; exit 1
@@ -54,7 +53,6 @@ cat > /etc/systemd/system/paintball.service <<SVC
 Description=Paintball Arena - servidor da partida
 After=network-online.target
 Wants=network-online.target
-
 [Service]
 User=paintball
 WorkingDirectory=$DIR
@@ -62,7 +60,6 @@ Environment=HOME=$DIR
 ExecStart=$GODOT_BIN --headless --path $DIR res://scenes/server.tscn -- --port 7777 --mm-port 7778 --map $MAPA --dom-port 7779 --dom-map $MAPA_DOM --team-size $TIME_DOM --elim-port 7781 --contas $DATA/contas.json
 Restart=always
 RestartSec=3
-
 [Install]
 WantedBy=multi-user.target
 SVC
@@ -71,18 +68,21 @@ systemctl enable paintball >/dev/null 2>&1
 systemctl restart paintball
 
 # firewall da própria VPS (se estiver ligado)
+# UDP 7782-7785 = salas com código (Partida Personalizada)
 if command -v ufw >/dev/null 2>&1 && ufw status | grep -q "Status: active"; then
   ufw allow 7777/udp >/dev/null
   ufw allow 7778/tcp >/dev/null
   ufw allow 7779/udp >/dev/null
   ufw allow 7781/udp >/dev/null
+  ufw allow 7782:7785/udp >/dev/null
 fi
-# algumas VPS (ex.: Oracle) vêm com regras de iptables bloqueando tudo: libera as 3 portas
+# algumas VPS (ex.: Oracle) vêm com regras de iptables bloqueando tudo: libera as portas
 if command -v iptables >/dev/null 2>&1; then
   iptables -C INPUT -p udp --dport 7777 -j ACCEPT 2>/dev/null || iptables -I INPUT -p udp --dport 7777 -j ACCEPT
   iptables -C INPUT -p tcp --dport 7778 -j ACCEPT 2>/dev/null || iptables -I INPUT -p tcp --dport 7778 -j ACCEPT
   iptables -C INPUT -p udp --dport 7779 -j ACCEPT 2>/dev/null || iptables -I INPUT -p udp --dport 7779 -j ACCEPT
   iptables -C INPUT -p udp --dport 7781 -j ACCEPT 2>/dev/null || iptables -I INPUT -p udp --dport 7781 -j ACCEPT
+  iptables -C INPUT -p udp --dport 7782:7785 -j ACCEPT 2>/dev/null || iptables -I INPUT -p udp --dport 7782:7785 -j ACCEPT
   command -v netfilter-persistent >/dev/null 2>&1 && netfilter-persistent save >/dev/null 2>&1 || true
 fi
 
@@ -91,12 +91,13 @@ IP=$(curl -s -4 https://api.ipify.org || hostname -I | awk '{print $1}')
 echo ""
 if systemctl is-active --quiet paintball; then
   echo "PRONTO! Servidor ligado."
-  echo "No jogo: Configurações > Online > endereço:  ws://$IP:7778"
-  echo "Ver o que está acontecendo:   journalctl -u paintball -f"
+  echo "No jogo: Configurações > Online > endereço: ws://$IP:7778"
+  echo "Ver o que está acontecendo: journalctl -u paintball -f"
 else
-  echo "O servidor não ligou. Veja o erro com:  journalctl -u paintball -n 50"
+  echo "O servidor não ligou. Veja o erro com: journalctl -u paintball -n 50"
 fi
 echo "Salas: CAPTURA DA BANDEIRA ($MAPA) na UDP 7777, DOMINAÇÃO ($MAPA_DOM, ${TIME_DOM}x${TIME_DOM}) na UDP 7779"
-echo "       e ELIMINAÇÃO EM EQUIPE (5x5, Gruta/Deserto/Aeroporto em rodízio, vale ranking) na UDP 7781."
+echo "  e ELIMINAÇÃO EM EQUIPE (5x5, Gruta/Deserto/Aeroporto em rodízio, vale ranking) na UDP 7781."
+echo "  Salas com código dos amigos (Partida Personalizada): UDP 7782 a 7785 (até 4 ao mesmo tempo)."
 echo "Contas dos jogadores: $DATA/contas.json (as senhas não ficam salvas, só o resumo)."
-echo "Lembre de liberar no painel da VPS (firewall/security group): UDP 7777, TCP 7778, UDP 7779 e UDP 7781."
+echo "Lembre de liberar no painel da VPS (firewall/security group): UDP 7777, TCP 7778, UDP 7779, UDP 7781 e UDP 7782-7785."
