@@ -13,9 +13,11 @@ case "$(uname -m)" in
   *) echo "Processador não suportado: $(uname -m)"; exit 1 ;;
 esac
 GODOT_BIN="$GODOT_DIR/Godot_v${GODOT_VER}-stable_linux.${GODOT_ARCH}"
-MAPA="${MAPA:-vila}"          # mapa da CAPTURA DA BANDEIRA: vila, aeroporto, gruta, deserto ou splatwar (ex.: MAPA=gruta bash instalar_servidor.sh)
-MAPA_DOM="${MAPA_DOM:-deserto}"   # mapa da DOMINAÇÃO (ex.: MAPA_DOM=vila bash instalar_servidor.sh)
+MAPA="splatwar"               # desde 2026-12-12 o online tem só a SPLATWAR ARENA (os mapas antigos saíram do jogo)
+MAPA_DOM="splatwar"
 TIME_DOM="${TIME_DOM:-5}"     # jogadores por time na Dominação (5 = 5x5)
+LIDER="${LIDER:-}"            # CONTA LÍDER: apelido de uma conta JÁ CRIADA (ex.: LIDER=MeuApelido bash instalar_servidor.sh).
+                              # Fica só na VPS ($DATA/lider.json). Sem LIDER, a conta líder que já existia continua.
 
 cd "$(dirname "$0")"
 if [ ! -f paintball_servidor.zip ]; then
@@ -44,6 +46,19 @@ mkdir -p "$DATA"
 chown paintball:paintball "$DATA"
 chmod 700 "$DATA"
 [ -f "$DATA/contas.json" ] && cp "$DATA/contas.json" "$DATA/contas.backup.json"   # cópia antes de atualizar
+if [ -n "$LIDER" ]; then
+  # só aceita uma conta que existe (o apelido é conferido no contas.json, sem diferenciar maiúsculas)
+  if [ -f "$DATA/contas.json" ] && grep -qiF "\"name\": \"$LIDER\"" "$DATA/contas.json"; then
+    NOME=$(grep -oiF "\"name\": \"$LIDER\"" "$DATA/contas.json" | head -n1 | sed 's/.*: "\(.*\)"/\1/')
+    printf '{"lider": "%s"}\n' "$NOME" > "$DATA/lider.json"
+    chown paintball:paintball "$DATA/lider.json"
+    chmod 600 "$DATA/lider.json"
+    echo "Conta líder definida: $NOME"
+  else
+    echo "ATENÇÃO: não existe conta com o apelido '$LIDER'. A conta líder NÃO foi definida."
+    echo "Contas parecidas:"; grep -oi "\"name\": \"[^\"]*${LIDER:0:4}[^\"]*\"" "$DATA/contas.json" 2>/dev/null | head -n 10 || true
+  fi
+fi
 
 echo "== 4/5 Preparando os arquivos do jogo (pode levar 1-2 minutos)"
 sudo -u paintball HOME="$DIR" "$GODOT_BIN" --headless --path "$DIR" --import >/dev/null 2>&1 || true
@@ -99,7 +114,7 @@ else
   echo "O servidor não ligou. Veja o erro com:  journalctl -u paintball -n 50"
 fi
 echo "Salas: CAPTURA DA BANDEIRA ($MAPA) na UDP 7777, DOMINAÇÃO ($MAPA_DOM, ${TIME_DOM}x${TIME_DOM}) na UDP 7779"
-echo "       e ELIMINAÇÃO EM EQUIPE (5x5, Gruta/Deserto/Aeroporto/Splatwar em rodízio, vale ranking) na UDP 7781."
+echo "       e ELIMINAÇÃO EM EQUIPE (5x5, Splatwar Arena, vale ranking) na UDP 7781."
 echo "       Salas com código (Partida Personalizada): até 4 ao mesmo tempo, UDP 7782 a 7785."
 echo "Contas dos jogadores: $DATA/contas.json (as senhas não ficam salvas, só o resumo)."
 echo "Lembre de liberar no painel da VPS (firewall/security group): UDP 7777, TCP 7778, UDP 7779, UDP 7781 e UDP 7782 a 7785."
