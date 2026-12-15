@@ -74,7 +74,7 @@ Wants=network-online.target
 User=paintball
 WorkingDirectory=$DIR
 Environment=HOME=$DIR
-ExecStart=$GODOT_BIN --headless --path $DIR res://scenes/server.tscn -- --port 7777 --mm-port 7778 --map $MAPA --dom-port 7779 --dom-map $MAPA_DOM --team-size $TIME_DOM --elim-port 7781 --bomb-port 7780 --modes ctf,dom,elim,bomb --contas $DATA/contas.json
+ExecStart=$GODOT_BIN --headless --path $DIR res://scenes/server.tscn -- --port 7777 --mm-port 7778 --map $MAPA --dom-port 7779 --dom-map $MAPA_DOM --team-size $TIME_DOM --elim-port 7781 --bomb-port 7780 --modes ctf,dom,elim,chaves --chaves-size 9 --contas $DATA/contas.json
 Restart=always
 RestartSec=3
 
@@ -116,8 +116,8 @@ else
   echo "O servidor não ligou. Veja o erro com:  journalctl -u paintball -n 50"
 fi
 echo "Salas: CAPTURA DA BANDEIRA ($MAPA) na UDP 7777, DOMINAÇÃO ($MAPA_DOM, ${TIME_DOM}x${TIME_DOM}) na UDP 7779"
-echo "       e ELIMINAÇÃO EM EQUIPE (5x5, Splatwar Arena, vale ranking) na UDP 7781."
-echo "       PLANTAR A BOMBA (5x5, Pátio Industrial) na UDP 7780."
+echo "       e ELIMINAÇÃO EM EQUIPE (5x5, Splatwar Arena) na UDP 7781."
+echo "       OPERAÇÃO CHAVES 3v3v3 (Base Tríplice, partida rápida de 9, a ÚNICA que vale ranking): abre nas UDP 7782 a 7785."
 echo "       Salas com código (Partida Personalizada): até 4 ao mesmo tempo, UDP 7782 a 7785."
 echo "Contas dos jogadores: $DATA/contas.json (as senhas não ficam salvas, só o resumo)."
 echo "Lembre de liberar no painel da VPS (firewall/security group): UDP 7777, TCP 7778, UDP 7779, UDP 7780, UDP 7781 e UDP 7782 a 7785."
