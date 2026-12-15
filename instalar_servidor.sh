@@ -26,7 +26,7 @@ fi
 
 echo "== 1/5 Instalando ferramentas"
 apt-get update -y >/dev/null
-apt-get install -y unzip wget curl ca-certificates >/dev/null
+apt-get install -y unzip wget curl ca-certificates python3 >/dev/null
 
 echo "== 2/5 Baixando a Godot ${GODOT_VER} (sem tela)"
 mkdir -p "$GODOT_DIR"
@@ -58,6 +58,13 @@ if [ -n "$LIDER" ]; then
     echo "ATENÇÃO: não existe conta com o apelido '$LIDER'. A conta líder NÃO foi definida."
     echo "Contas parecidas:"; grep -oi "\"name\": \"[^\"]*${LIDER:0:4}[^\"]*\"" "$DATA/contas.json" 2>/dev/null | head -n 10 || true
   fi
+fi
+
+# CHAVES DE ACESSO: na primeira instalação cria 20 (o APK repassado não funciona sem uma chave)
+sed -i 's/\r$//' "$DIR/servidor/acesso.sh" 2>/dev/null || true
+if [ ! -f "$DATA/acesso.json" ]; then
+  ACESSO="$DATA/acesso.json" bash "$DIR/servidor/acesso.sh" novas "${CHAVES:-20}" > "$DATA/chaves_iniciais.txt"
+  NOVAS_CHAVES=1
 fi
 
 echo "== 4/5 Preparando os arquivos do jogo (pode levar 1-2 minutos)"
@@ -120,4 +127,10 @@ echo "       e ELIMINAÇÃO EM EQUIPE (5x5, Splatwar Arena) na UDP 7781."
 echo "       OPERAÇÃO CHAVES 3v3v3 (Base Tríplice, partida rápida de 9, a ÚNICA que vale ranking): abre nas UDP 7782 a 7785."
 echo "       Salas com código (Partida Personalizada): até 4 ao mesmo tempo, UDP 7782 a 7785."
 echo "Contas dos jogadores: $DATA/contas.json (as senhas não ficam salvas, só o resumo)."
+echo ""
+echo "CHAVES DE ACESSO (cada uma vale para UMA conta em UM celular):"
+if [ -n "${NOVAS_CHAVES:-}" ]; then cat "$DATA/chaves_iniciais.txt"; fi
+echo "  ver todas:        bash $DIR/servidor/acesso.sh lista"
+echo "  criar mais 10:    bash $DIR/servidor/acesso.sh novas 10"
+echo "  trocou de celular: bash $DIR/servidor/acesso.sh liberar APELIDO"
 echo "Lembre de liberar no painel da VPS (firewall/security group): UDP 7777, TCP 7778, UDP 7779, UDP 7780, UDP 7781 e UDP 7782 a 7785."
