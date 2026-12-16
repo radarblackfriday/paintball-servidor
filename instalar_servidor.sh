@@ -107,7 +107,7 @@ if command -v ufw >/dev/null 2>&1 && ufw status | grep -q "Status: active"; then
   ufw allow 7779/udp >/dev/null
   ufw allow 7781/udp >/dev/null
   ufw allow 7780/udp >/dev/null
-  ufw allow 7782:7785/udp >/dev/null      # salas com código (Partida Personalizada)
+  ufw allow 7782:7841/udp >/dev/null      # partidas abertas na hora: salas com código, fila da Operação Chaves e salas extras
 fi
 # algumas VPS (ex.: Oracle) vêm com regras de iptables bloqueando tudo: libera as portas do jogo
 if command -v iptables >/dev/null 2>&1; then
@@ -116,7 +116,7 @@ if command -v iptables >/dev/null 2>&1; then
   iptables -C INPUT -p udp --dport 7779 -j ACCEPT 2>/dev/null || iptables -I INPUT -p udp --dport 7779 -j ACCEPT
   iptables -C INPUT -p udp --dport 7781 -j ACCEPT 2>/dev/null || iptables -I INPUT -p udp --dport 7781 -j ACCEPT
   iptables -C INPUT -p udp --dport 7780 -j ACCEPT 2>/dev/null || iptables -I INPUT -p udp --dport 7780 -j ACCEPT
-  iptables -C INPUT -p udp --dport 7782:7785 -j ACCEPT 2>/dev/null || iptables -I INPUT -p udp --dport 7782:7785 -j ACCEPT
+  iptables -C INPUT -p udp --dport 7782:7841 -j ACCEPT 2>/dev/null || iptables -I INPUT -p udp --dport 7782:7841 -j ACCEPT
   command -v netfilter-persistent >/dev/null 2>&1 && netfilter-persistent save >/dev/null 2>&1 || true
 fi
 
@@ -133,8 +133,8 @@ fi
 echo "Sala personalizada: todos os mapas (Splatwar, Forest War, Campo Aberto; Base Tríplice na Operação Chaves)."
 echo "Salas: CAPTURA DA BANDEIRA ($MAPA) na UDP 7777, DOMINAÇÃO ($MAPA_DOM, ${TIME_DOM}x${TIME_DOM}) na UDP 7779"
 echo "       e ELIMINAÇÃO EM EQUIPE (5x5, Splatwar Arena) na UDP 7781."
-echo "       OPERAÇÃO CHAVES 3v3v3 (Base Tríplice, partida rápida de 9, a ÚNICA que vale ranking): abre nas UDP 7782 a 7785."
-echo "       Salas com código (Partida Personalizada): até 4 ao mesmo tempo, UDP 7782 a 7785."
+echo "       OPERAÇÃO CHAVES 3v3v3 (Base Tríplice, partida rápida de 9, a ÚNICA que vale ranking): abre nas UDP 7782 a 7841."
+echo "       Salas com código (Partida Personalizada) e salas EXTRAS quando a partida rápida enche: até 60 partidas ao mesmo tempo, UDP 7782 a 7841."
 echo "Contas dos jogadores: $DATA/contas.json (as senhas não ficam salvas, só o resumo)."
 echo ""
 echo "CHAVES DE ACESSO (cada uma vale para UMA conta em UM celular):"
@@ -144,4 +144,4 @@ echo "  ver só as livres:  bash $DIR/servidor/acesso.sh livres"
 echo "  ver todas:        bash $DIR/servidor/acesso.sh lista"
 echo "  criar mais 10:    bash $DIR/servidor/acesso.sh novas 10"
 echo "  trocou de celular: bash $DIR/servidor/acesso.sh liberar APELIDO"
-echo "Lembre de liberar no painel da VPS (firewall/security group): UDP 7777, TCP 7778, UDP 7779, UDP 7780, UDP 7781 e UDP 7782 a 7785."
+echo "Lembre de liberar no painel da VPS (firewall/security group): UDP 7777, TCP 7778, UDP 7779, UDP 7780, UDP 7781 e UDP 7782 a 7841."
