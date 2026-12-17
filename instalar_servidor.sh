@@ -60,6 +60,23 @@ if [ -n "$LIDER" ]; then
   fi
 fi
 
+# RECARGA DE DIAMANTES por PIX (Mercado Pago): MP=1 bash instalar_servidor.sh pede o Access Token
+# (o texto não aparece na tela enquanto você cola). Fica só na VPS ($DATA/mercadopago.json).
+[ -f "$DATA/pagamentos.json" ] && cp "$DATA/pagamentos.json" "$DATA/pagamentos.backup.json"
+if [ "${MP:-}" = "1" ]; then
+  read -rsp "Cole o Access Token de PRODUÇÃO do Mercado Pago (começa com APP_USR-) e aperte Enter: " MPTOKEN < /dev/tty
+  echo
+  MPTOKEN=$(printf '%s' "$MPTOKEN" | tr -d '[:space:]"\\')
+  if [ "${MPTOKEN#APP_USR-}" != "$MPTOKEN" ] && [ ${#MPTOKEN} -gt 30 ]; then
+    printf '{"access_token": "%s"}\n' "$MPTOKEN" > "$DATA/mercadopago.json"
+    chown paintball:paintball "$DATA/mercadopago.json"
+    chmod 600 "$DATA/mercadopago.json"
+    echo "Recarga PIX: chave do Mercado Pago guardada."
+  else
+    echo "ATENÇÃO: isso não parece um Access Token de produção (APP_USR-...). A recarga NÃO foi ligada."
+  fi
+  unset MPTOKEN
+fi
 # CHAVES DE ACESSO: na primeira instalação cria 20 (o APK repassado não funciona sem uma chave)
 sed -i 's/\r$//' "$DIR/servidor/acesso.sh" 2>/dev/null || true
 if [ ! -f "$DATA/acesso.json" ]; then
@@ -144,4 +161,5 @@ echo "  ver só as livres:  bash $DIR/servidor/acesso.sh livres"
 echo "  ver todas:        bash $DIR/servidor/acesso.sh lista"
 echo "  criar mais 10:    bash $DIR/servidor/acesso.sh novas 10"
 echo "  trocou de celular: bash $DIR/servidor/acesso.sh liberar APELIDO"
+if [ -f "$DATA/mercadopago.json" ]; then echo "Recarga de diamantes por PIX: LIGADA."; else echo "Recarga de diamantes por PIX: desligada (para ligar: MP=1 bash instalar_servidor.sh)."; fi
 echo "Lembre de liberar no painel da VPS (firewall/security group): UDP 7777, TCP 7778, UDP 7779, UDP 7780, UDP 7781 e UDP 7782 a 7841."
