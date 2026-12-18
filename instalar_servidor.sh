@@ -149,7 +149,7 @@ else
 fi
 echo "Sala personalizada: todos os mapas (Splatwar, Forest War, Campo Aberto; Base Tríplice na Operação Chaves)."
 echo "Salas: CAPTURA DA BANDEIRA ($MAPA) na UDP 7777, DOMINAÇÃO ($MAPA_DOM, ${TIME_DOM}x${TIME_DOM}) na UDP 7779"
-echo "       e ELIMINAÇÃO EM EQUIPE (5x5, Splatwar Arena) na UDP 7781."
+echo "       e ELIMINAÇÃO EM EQUIPE (5x5, Splatwar Arena) na UDP 7781; CAMPEONATO (4x4, ranqueada, botão da base) na UDP 7780."
 echo "       OPERAÇÃO CHAVES 3v3v3 (Base Tríplice, partida rápida de 9, a ÚNICA que vale ranking): abre nas UDP 7782 a 7841."
 echo "       Salas com código (Partida Personalizada) e salas EXTRAS quando a partida rápida enche: até 60 partidas ao mesmo tempo, UDP 7782 a 7841."
 echo "Contas dos jogadores: $DATA/contas.json (as senhas não ficam salvas, só o resumo)."
