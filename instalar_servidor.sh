@@ -77,6 +77,41 @@ if [ "${MP:-}" = "1" ]; then
   fi
   unset MPTOKEN
 fi
+# LOGIN COM GMAIL E FACEBOOK: LOGIN=1 bash instalar_servidor.sh pede as chaves (as secretas não aparecem na tela).
+# Ficam só na VPS ($DATA/login_social.json). Enter em branco = não mexe naquela parte.
+if [ "${LOGIN:-}" = "1" ]; then
+  read -rp  "GOOGLE - ID do cliente (termina com .apps.googleusercontent.com), ou Enter para pular: " G_ID < /dev/tty
+  G_SEC=""; [ -n "$G_ID" ] && { read -rsp "GOOGLE - chave secreta do cliente: " G_SEC < /dev/tty; echo; }
+  read -rp  "FACEBOOK - ID do aplicativo (só números), ou Enter para pular: " F_ID < /dev/tty
+  F_TOK=""; [ -n "$F_ID" ] && { read -rsp "FACEBOOK - token do cliente (Configurações > Avançado): " F_TOK < /dev/tty; echo; }
+  G_ID="$G_ID" G_SEC="$G_SEC" F_ID="$F_ID" F_TOK="$F_TOK" ARQ="$DATA/login_social.json" python3 - <<'PY'
+import json, os
+arq = os.environ["ARQ"]
+try:
+    d = json.load(open(arq))
+except Exception:
+    d = {}
+g, gs, f, ft = (os.environ[k].strip() for k in ("G_ID", "G_SEC", "F_ID", "F_TOK"))
+if g:
+    if g.endswith(".apps.googleusercontent.com") and gs:
+        d["google"] = {"client_id": g, "client_secret": gs}
+        print("Login com Gmail: guardado.")
+    else:
+        print("ATENÇÃO: o ID do Google precisa terminar com .apps.googleusercontent.com e ter a chave secreta. NÃO foi ligado.")
+if f:
+    if f.isdigit() and ft:
+        d["facebook"] = {"app_id": f, "client_token": ft}
+        print("Login com Facebook: guardado.")
+    else:
+        print("ATENÇÃO: o ID do Facebook tem só números e precisa do token do cliente. NÃO foi ligado.")
+fd = os.open(arq, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+with os.fdopen(fd, "w") as h:
+    json.dump(d, h)
+PY
+  chown paintball:paintball "$DATA/login_social.json"
+  chmod 600 "$DATA/login_social.json"
+  unset G_SEC F_TOK
+fi
 # CHAVES DE ACESSO: na primeira instalação cria 20 (o APK repassado não funciona sem uma chave)
 sed -i 's/\r$//' "$DIR/servidor/acesso.sh" 2>/dev/null || true
 if [ ! -f "$DATA/acesso.json" ]; then
@@ -162,4 +197,6 @@ echo "  ver todas:        bash $DIR/servidor/acesso.sh lista"
 echo "  criar mais 10:    bash $DIR/servidor/acesso.sh novas 10"
 echo "  trocou de celular: bash $DIR/servidor/acesso.sh liberar APELIDO"
 if [ -f "$DATA/mercadopago.json" ]; then echo "Recarga de diamantes por PIX: LIGADA."; else echo "Recarga de diamantes por PIX: desligada (para ligar: MP=1 bash instalar_servidor.sh)."; fi
+if grep -q '"google"' "$DATA/login_social.json" 2>/dev/null; then echo "Entrar com Gmail: LIGADO."; else echo "Entrar com Gmail: desligado (para ligar: LOGIN=1 bash instalar_servidor.sh)."; fi
+if grep -q '"facebook"' "$DATA/login_social.json" 2>/dev/null; then echo "Entrar com Facebook: LIGADO."; else echo "Entrar com Facebook: desligado."; fi
 echo "Lembre de liberar no painel da VPS (firewall/security group): UDP 7777, TCP 7778, UDP 7779, UDP 7780, UDP 7781 e UDP 7782 a 7841."
