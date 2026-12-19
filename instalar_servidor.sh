@@ -72,6 +72,14 @@ if [ "${MP:-}" = "1" ]; then
     chown paintball:paintball "$DATA/mercadopago.json"
     chmod 600 "$DATA/mercadopago.json"
     echo "Recarga PIX: chave do Mercado Pago guardada."
+    # pergunta ao Mercado Pago se a chave vale (ela vai pela entrada, não aparece na lista de processos)
+    MPME=$(printf 'header = "Authorization: Bearer %s"\n' "$MPTOKEN" | curl -s -m 20 -K - https://api.mercadopago.com/users/me || true)
+    case "$MPME" in
+      *test_user*) echo "ATENÇÃO: essa chave é de TESTE. Os PIX NÃO vão receber dinheiro de verdade. Use a de PRODUÇÃO." ;;
+      *'"id"'*) echo "Recarga PIX: o Mercado Pago ACEITOU a chave." ;;
+      *) echo "ATENÇÃO: o Mercado Pago NÃO reconheceu a chave. Confira se copiou inteira e rode de novo." ;;
+    esac
+    unset MPME
   else
     echo "ATENÇÃO: isso não parece um Access Token de produção (APP_USR-...). A recarga NÃO foi ligada."
   fi
