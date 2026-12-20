@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  7,
-    "texto":  "Kill feed exclusivo da P90 Raio e da MP7 Gosma, tiro que nao saia, tiro no deslize, mira da Aurelia e protecao contra fechar no Alto/Ultra",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_7.pck",
-    "size":  37378688,
-    "sha256":  "d1f4579e2f985f53909fd25a5e77fa88af7c0ce321a3b8c6ca82e0f132622929"
+    "n":  8,
+    "texto":  "Eliminacao ranqueada alterna Campo Dominante e Splatwar Arena",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_8.pck",
+    "size":  37379120,
+    "sha256":  "cf6b9d7293f37f689b19d2ab63a19be956eef164c5f1e1f598b8c43464c59ae9"
 }
