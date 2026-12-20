@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  4,
-    "texto":  "Atualização 4: P90 Raio de Espinho, Uzi Gosma Verde, SKENY, armas com números reais e correção de fechamento no celular",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_4.pck",
-    "size":  22640460,
-    "sha256":  "cf6a75d4d2f794a988aebe34d1460f49cca0d384099627bdf6b8f424228fd726"
+    "n":  5,
+    "texto":  "Atualização 5: a arma verde agora se chama MP7 // GOSMA VERDE",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_5.pck",
+    "size":  22640428,
+    "sha256":  "092cc5de15928d48b0a4e007f4111b901312b8bb64baae3edfb262df60608011"
 }
