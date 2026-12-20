@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  3,
-    "texto":  "DEFUSE: C4 nova, maleta de desarme, suas skins na partida e som de passo em cada piso",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_3.pck",
-    "size":  6994844,
-    "sha256":  "1fb5a326de9970412dca4f29eabb386ccbb9af5e4421e36da1eae1c96e78f184"
+    "n":  4,
+    "texto":  "Atualização 4: P90 Raio de Espinho, Uzi Gosma Verde, SKENY, armas com números reais e correção de fechamento no celular",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_4.pck",
+    "size":  22640460,
+    "sha256":  "cf6a75d4d2f794a988aebe34d1460f49cca0d384099627bdf6b8f424228fd726"
 }
