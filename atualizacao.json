@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  2,
-    "texto":  "NOVO: mapa Operação Favela Zero e modo DEFUSE (C4, loja, colete e passos)",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_2.pck",
-    "size":  5037740,
-    "sha256":  "0c2ccff611669d2aa0d3b8ed9e0077e0d6c47c16ffa05f9e89c7c8e896327bcf"
+    "n":  3,
+    "texto":  "DEFUSE: C4 nova, maleta de desarme, suas skins na partida e som de passo em cada piso",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_3.pck",
+    "size":  6994844,
+    "sha256":  "1fb5a326de9970412dca4f29eabb386ccbb9af5e4421e36da1eae1c96e78f184"
 }
