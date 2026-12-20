@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  1,
-    "texto":  "Squad: convide o amigo e joguem juntos no mesmo lobby",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_1.pck",
-    "size":  372728,
-    "sha256":  "562ee87b097513c5881ed8c2a00c3e8b3e53fd7aafab7f75e8ec09fb16efb991"
+    "n":  2,
+    "texto":  "NOVO: mapa Operação Favela Zero e modo DEFUSE (C4, loja, colete e passos)",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_2.pck",
+    "size":  5037740,
+    "sha256":  "0c2ccff611669d2aa0d3b8ed9e0077e0d6c47c16ffa05f9e89c7c8e896327bcf"
 }
