@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  6,
-    "texto":  "Novos personagens KROWN e NOCTURNO, C4 presa nas costas no Defuse, Favela Zero sem afundar nos telhados e mais leve",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_6.pck",
-    "size":  37087836,
-    "sha256":  "3887538312cd44212b65ec1e06f3d1fe9845f19b7a45dcbe195ee52786f8c621"
+    "n":  7,
+    "texto":  "Kill feed exclusivo da P90 Raio e da MP7 Gosma, tiro que nao saia, tiro no deslize, mira da Aurelia e protecao contra fechar no Alto/Ultra",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_7.pck",
+    "size":  37378688,
+    "sha256":  "d1f4579e2f985f53909fd25a5e77fa88af7c0ce321a3b8c6ca82e0f132622929"
 }
