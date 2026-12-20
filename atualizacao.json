@@ -3,6 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  0,
-    "texto":  ""
+    "n":  1,
+    "texto":  "Squad: convide o amigo e joguem juntos no mesmo lobby",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_1.pck",
+    "size":  372728,
+    "sha256":  "562ee87b097513c5881ed8c2a00c3e8b3e53fd7aafab7f75e8ec09fb16efb991"
 }
