@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  11,
-    "texto":  "Roleta de diamantes, Defuse sem fechar, squad com jogadores, cla de 12, protecao contra skin sem compra",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_11.pck",
-    "size":  51033196,
-    "sha256":  "6d793ce46facf6f7f7d6c804cbede122c5787aefff83562229bc8a447ff671d1"
+    "n":  12,
+    "texto":  "Roleta: MP7 Gosma Verde no lugar da MP7 Dragao Cyber",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_12.pck",
+    "size":  51033228,
+    "sha256":  "f92a7c06336871b3a7c7072b9f2b423d1d5641b635ecbc867c743adcdc8b93b2"
 }
