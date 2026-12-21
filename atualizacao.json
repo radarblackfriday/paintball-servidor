@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  9,
-    "texto":  "Passe exclusivo da beta: ALP AWP Ultra, Rei do Caos e P90 preto e dourado",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_9.pck",
-    "size":  46458020,
-    "sha256":  "1ee8ed4b2d21d2c3f2ba1aacc3bac1d030efb0c916c32e627bbfc3d11da70128"
+    "n":  10,
+    "texto":  "Cartao troca-nick, perfil, voz do time, correr automatico, giroscopio lateral e correcao de crash",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_10.pck",
+    "size":  51708168,
+    "sha256":  "326398fc3d3c1868d02df0aff22b6cdf0f6e417b0cdae783f41b791797126d65"
 }
