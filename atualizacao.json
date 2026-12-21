@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  13,
-    "texto":  "SCARLET: cabelo com movimento",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_13.pck",
-    "size":  51049412,
-    "sha256":  "8991eba23a46f736c59569ebb1997f6ca84364683f13664ae4eb58a8cfbb87a5"
+    "n":  14,
+    "texto":  "Arma e cabeça não entram mais na parede, corpo cai no chão e placar mostra quem foi eliminado (abre também assistindo)",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_14.pck",
+    "size":  51060212,
+    "sha256":  "e03cff42be3bf262ee3d3cad9735d6083a8a364643f71feda561d8cdb9bdda63"
 }
