@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  12,
-    "texto":  "Roleta: MP7 Gosma Verde no lugar da MP7 Dragao Cyber",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_12.pck",
-    "size":  51033228,
-    "sha256":  "f92a7c06336871b3a7c7072b9f2b423d1d5641b635ecbc867c743adcdc8b93b2"
+    "n":  13,
+    "texto":  "SCARLET: cabelo com movimento",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_13.pck",
+    "size":  51049412,
+    "sha256":  "8991eba23a46f736c59569ebb1997f6ca84364683f13664ae4eb58a8cfbb87a5"
 }
