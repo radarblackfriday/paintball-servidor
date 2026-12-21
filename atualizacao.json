@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  8,
-    "texto":  "Eliminacao ranqueada alterna Campo Dominante e Splatwar Arena",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_8.pck",
-    "size":  37379120,
-    "sha256":  "cf6b9d7293f37f689b19d2ab63a19be956eef164c5f1e1f598b8c43464c59ae9"
+    "n":  9,
+    "texto":  "Passe exclusivo da beta: ALP AWP Ultra, Rei do Caos e P90 preto e dourado",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_9.pck",
+    "size":  46458020,
+    "sha256":  "1ee8ed4b2d21d2c3f2ba1aacc3bac1d030efb0c916c32e627bbfc3d11da70128"
 }
