@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  19,
-    "texto":  "Voz nas eliminacoes, Christmas Arena de dia e sem barreira invisivel",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_19.pck",
-    "size":  86626604,
-    "sha256":  "b921e8ca5687d422b3a2461019cf9203aef0777bdc31b3cd21de68ba82c83327"
+    "n":  20,
+    "texto":  "Ajustes e melhorias internas",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_20.pck",
+    "size":  86632236,
+    "sha256":  "3a357dbe259f4b978e4d5b181782f1084e8e9a1c5d7d7286718261a4613a0ebb"
 }
