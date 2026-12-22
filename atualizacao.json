@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  17,
-    "texto":  "AWP por parte do corpo (so a cabeca elimina), colete conta como vida, muretas do Christmas Arena sem piscar",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_17.pck",
-    "size":  82271844,
-    "sha256":  "3f6e3783be82d9d78949d46ca1fef633544e4763e9e1a05cb52b360d9efbe088"
+    "n":  18,
+    "texto":  "AWP 1 tiro na cabeca ou 2 no corpo, numeros de dano, vida por dano, Natal na fila Campo Dominante",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_18.pck",
+    "size":  82275380,
+    "sha256":  "5c4eba40aacfa1be8f76cd281b54371d8ce5584fed4fd8738265521fc4475ac4"
 }
