@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  14,
-    "texto":  "Arma e cabeça não entram mais na parede, corpo cai no chão e placar mostra quem foi eliminado (abre também assistindo)",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_14.pck",
-    "size":  51060212,
-    "sha256":  "e03cff42be3bf262ee3d3cad9735d6083a8a364643f71feda561d8cdb9bdda63"
+    "n":  16,
+    "texto":  "NOELLA e KRAMPUS (combo de Natal), Christmas Arena na Eliminacao, colete de 50, barra de vida editavel, progresso salvo na conta e correcoes contra o jogo fechar",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_16.pck",
+    "size":  82273156,
+    "sha256":  "b13714e1d33e0e38b440d6133ae1a38d7181e5659f451e319d42cd9ed639895a"
 }
