@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  21,
-    "texto":  "LULI e JESS refeitas, NOELLA de rosto novo e bastao mais rapido",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_21.pck",
-    "size":  98075844,
-    "sha256":  "07b354673141fea544d63317f2e629345efbc27150995c02cd89340d6991e6ca"
+    "n":  22,
+    "texto":  "Jogo mais leve: menos memoria, menos travadas, mesma qualidade",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_22.pck",
+    "size":  98103024,
+    "sha256":  "b129aeeaecf8d7113701c9c64c455e96eb0f8fdcc3e342562f90380f5f233365"
 }
