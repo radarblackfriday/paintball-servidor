@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  28,
-    "texto":  "Capim em pe no mapa Natal Tropical.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_28.pck",
-    "size":  102859816,
-    "sha256":  "7e483b48626c7a3683f242eb31fe43fa07443f2002e74e6e5abc81ba13cd4e40"
+    "n":  29,
+    "texto":  "CONTA SALVA: apagou o jogo ou trocou de celular? Entre com o mesmo apelido e senha e volta tudo.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_29.pck",
+    "size":  102868844,
+    "sha256":  "07cde8feb5d756c470f352ccf0ab1431f06efbdde26679ad6893f803d1f71669"
 }
