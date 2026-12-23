@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  23,
-    "texto":  "Personagens refeitos: Coringa, Nocturno, Krampus, Rei do Caos, Skeny, Gabs, Noella, Nath e Vital",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_23.pck",
-    "size":  69648932,
-    "sha256":  "701c883f77cf2fea0413840bb0b31cc7dafdb19578641ed3a5ed2464a1cabbea"
+    "n":  24,
+    "texto":  "Natal 2026: mapa ALASKA com tirolesas, EVENTO DE NATAL com SOPHI, AK-47 e SKS de graça, lobby de Natal, chat, emblemas e menos fechamentos.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_24.pck",
+    "size":  88715064,
+    "sha256":  "7d9439a4dc9d8dcfa85d02ef339b041a83495fe985f08f3c6ff01eec4bd7a344"
 }
