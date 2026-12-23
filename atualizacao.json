@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  25,
-    "texto":  "Mapa Alaska mais leve: menos calor e mais FPS, com o mesmo visual. Personagens seguram a arma de um jeito natural no lobby.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_25.pck",
-    "size":  88731420,
-    "sha256":  "bf86fe83583b0196c457857433f1c722f6aa71f668f6c23e6e4ac90b8cbbb6e3"
+    "n":  26,
+    "texto":  "Slide cancel, levantar na hora, movimento e recarga mais rápidos, deslize de joelhos novo e cartão troca-nick",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_26.pck",
+    "size":  89142860,
+    "sha256":  "b80ee199a0210c20b6e3119c73b835d2164012d8d1bd993ecfd8a3f9d2f9d9a2"
 }
