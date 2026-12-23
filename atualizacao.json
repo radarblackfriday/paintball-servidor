@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  24,
-    "texto":  "Natal 2026: mapa ALASKA com tirolesas, EVENTO DE NATAL com SOPHI, AK-47 e SKS de graça, lobby de Natal, chat, emblemas e menos fechamentos.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_24.pck",
-    "size":  88715064,
-    "sha256":  "7d9439a4dc9d8dcfa85d02ef339b041a83495fe985f08f3c6ff01eec4bd7a344"
+    "n":  25,
+    "texto":  "Mapa Alaska mais leve: menos calor e mais FPS, com o mesmo visual. Personagens seguram a arma de um jeito natural no lobby.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_25.pck",
+    "size":  88731420,
+    "sha256":  "bf86fe83583b0196c457857433f1c722f6aa71f668f6c23e6e4ac90b8cbbb6e3"
 }
