@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  26,
-    "texto":  "Slide cancel, levantar na hora, movimento e recarga mais rápidos, deslize de joelhos novo e cartão troca-nick",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_26.pck",
-    "size":  89142860,
-    "sha256":  "b80ee199a0210c20b6e3119c73b835d2164012d8d1bd993ecfd8a3f9d2f9d9a2"
+    "n":  27,
+    "texto":  "Mapa novo NATAL TROPICAL, contagem na base em todos os modos, painel de fim de partida com MVP e titulos, minimapa, ping, recarga mais rapida e jogo aberto sem chave.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_27.pck",
+    "size":  102641192,
+    "sha256":  "b701b892061e59ba8c9b5e043297a4104bd529bb03c9f2d068973fe2fcbda88c"
 }

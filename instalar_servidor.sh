@@ -120,19 +120,12 @@ PY
   chmod 600 "$DATA/login_social.json"
   unset G_SEC F_TOK
 fi
-# CHAVES DE ACESSO: na primeira instalação cria 20 (o APK repassado não funciona sem uma chave)
+# JOGO ABERTO (27): não existe mais chave de acesso. O acesso.json continua só para lembrar o celular de quem for bloqueado.
 sed -i 's/\r$//' "$DIR/servidor/acesso.sh" 2>/dev/null || true
 if [ ! -f "$DATA/acesso.json" ]; then
-  ACESSO="$DATA/acesso.json" bash "$DIR/servidor/acesso.sh" novas "${CHAVES:-20}" > "$DATA/chaves_iniciais.txt"
-  NOVAS_CHAVES=1
-fi
-# CHAVES RENOVADAS: a cada atualização, se sobrarem menos de 10 chaves livres, cria mais 30 (CHAVES_NOVAS=N muda;
-# CHAVES_NOVAS=0 não cria). As chaves já usadas continuam presas às contas (ninguém perde o acesso).
-LIVRES=$(ACESSO="$DATA/acesso.json" bash "$DIR/servidor/acesso.sh" livres 2>/dev/null | grep -cE '^  [A-Z0-9]{4}-[A-Z0-9]{4}$' || true)
-if [ -z "${NOVAS_CHAVES:-}" ] && [ "${LIVRES:-0}" -lt 10 ] && [ "${CHAVES_NOVAS:-30}" -gt 0 ]; then
-  ACESSO="$DATA/acesso.json" bash "$DIR/servidor/acesso.sh" novas "${CHAVES_NOVAS:-30}" > "$DATA/chaves_novas.txt"
+  echo '{"chaves": {}}' > "$DATA/acesso.json"
   chown paintball:paintball "$DATA/acesso.json" 2>/dev/null || true
-  CHAVES_RENOVADAS=1
+  chmod 600 "$DATA/acesso.json"
 fi
 
 # COMANDO "diamantes" (enviar diamantes para uma conta): diamantes APELIDO 100
@@ -201,13 +194,8 @@ echo "       OPERAÇÃO CHAVES 3v3v3 (Base Tríplice, partida rápida de 9, a Ú
 echo "       Salas com código (Partida Personalizada) e salas EXTRAS quando a partida rápida enche: até 60 partidas ao mesmo tempo, UDP 7782 a 7841."
 echo "Contas dos jogadores: $DATA/contas.json (as senhas não ficam salvas, só o resumo)."
 echo ""
-echo "CHAVES DE ACESSO (cada uma vale para UMA conta em UM celular):"
-if [ -n "${NOVAS_CHAVES:-}" ]; then cat "$DATA/chaves_iniciais.txt"; fi
-if [ -n "${CHAVES_RENOVADAS:-}" ]; then echo "  (as chaves livres tinham acabado: estas são NOVAS, salvas em $DATA/chaves_novas.txt)"; cat "$DATA/chaves_novas.txt"; fi
-echo "  ver só as livres:  bash $DIR/servidor/acesso.sh livres"
-echo "  ver todas:        bash $DIR/servidor/acesso.sh lista"
-echo "  criar mais 10:    bash $DIR/servidor/acesso.sh novas 10"
-echo "  trocou de celular: bash $DIR/servidor/acesso.sh liberar APELIDO"
+echo "JOGO ABERTO: qualquer pessoa cria conta e entra, sem chave de acesso."
+echo "  esqueceu a senha: bash $DIR/servidor/acesso.sh senha APELIDO"
 echo "ENVIAR DIAMANTES:   diamantes APELIDO 100     (outros: diamantes saldo APELIDO | diamantes historico)"
 if [ -f "$DATA/mercadopago.json" ]; then echo "Recarga de diamantes por PIX: LIGADA."; else echo "Recarga de diamantes por PIX: desligada (para ligar: MP=1 bash instalar_servidor.sh)."; fi
 if grep -q '"google"' "$DATA/login_social.json" 2>/dev/null; then echo "Entrar com Gmail: LIGADO."; else echo "Entrar com Gmail: desligado (para ligar: LOGIN=1 bash instalar_servidor.sh)."; fi
