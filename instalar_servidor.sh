@@ -135,6 +135,10 @@ if [ -z "${NOVAS_CHAVES:-}" ] && [ "${LIVRES:-0}" -lt 10 ] && [ "${CHAVES_NOVAS:
   CHAVES_RENOVADAS=1
 fi
 
+# COMANDO "diamantes" (enviar diamantes para uma conta): diamantes APELIDO 100
+printf '#!/bin/bash\nexec python3 %s/servidor/diamantes.py "$@"\n' "$DIR" > /usr/local/bin/diamantes
+chmod 755 /usr/local/bin/diamantes
+
 echo "== 4/5 Preparando os arquivos do jogo (pode levar 1-2 minutos)"
 sudo -u paintball HOME="$DIR" "$GODOT_BIN" --headless --path "$DIR" --import >/dev/null 2>&1 || true
 
@@ -204,6 +208,7 @@ echo "  ver só as livres:  bash $DIR/servidor/acesso.sh livres"
 echo "  ver todas:        bash $DIR/servidor/acesso.sh lista"
 echo "  criar mais 10:    bash $DIR/servidor/acesso.sh novas 10"
 echo "  trocou de celular: bash $DIR/servidor/acesso.sh liberar APELIDO"
+echo "ENVIAR DIAMANTES:   diamantes APELIDO 100     (outros: diamantes saldo APELIDO | diamantes historico)"
 if [ -f "$DATA/mercadopago.json" ]; then echo "Recarga de diamantes por PIX: LIGADA."; else echo "Recarga de diamantes por PIX: desligada (para ligar: MP=1 bash instalar_servidor.sh)."; fi
 if grep -q '"google"' "$DATA/login_social.json" 2>/dev/null; then echo "Entrar com Gmail: LIGADO."; else echo "Entrar com Gmail: desligado (para ligar: LOGIN=1 bash instalar_servidor.sh)."; fi
 if grep -q '"facebook"' "$DATA/login_social.json" 2>/dev/null; then echo "Entrar com Facebook: LIGADO."; else echo "Entrar com Facebook: desligado."; fi
