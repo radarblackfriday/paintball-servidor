@@ -131,6 +131,9 @@ fi
 # COMANDO "diamantes" (enviar diamantes para uma conta): diamantes APELIDO 100
 printf '#!/bin/bash\nexec python3 %s/servidor/diamantes.py "$@"\n' "$DIR" > /usr/local/bin/diamantes
 chmod 755 /usr/local/bin/diamantes
+# COMANDO "expulsar" (fecha a conta, o aparelho e a internet de alguem): expulsar APELIDO
+printf '#!/bin/bash\nexec python3 %s/servidor/expulsar.py "$@"\n' "$DIR" > /usr/local/bin/expulsar
+chmod 755 /usr/local/bin/expulsar
 
 echo "== 4/5 Preparando os arquivos do jogo (pode levar 1-2 minutos)"
 sudo -u paintball HOME="$DIR" "$GODOT_BIN" --headless --path "$DIR" --import >/dev/null 2>&1 || true
@@ -196,6 +199,7 @@ echo "Contas dos jogadores: $DATA/contas.json (as senhas não ficam salvas, só 
 echo ""
 echo "JOGO ABERTO: qualquer pessoa cria conta e entra, sem chave de acesso."
 echo "  esqueceu a senha: bash $DIR/servidor/acesso.sh senha APELIDO"
+echo "EXPULSAR ALGUEM:    expulsar APELIDO          (outros: expulsar perdoar APELIDO | expulsar lista)"
 echo "ENVIAR DIAMANTES:   diamantes APELIDO 100     (outros: diamantes saldo APELIDO | diamantes historico)"
 if [ -f "$DATA/mercadopago.json" ]; then echo "Recarga de diamantes por PIX: LIGADA."; else echo "Recarga de diamantes por PIX: desligada (para ligar: MP=1 bash instalar_servidor.sh)."; fi
 if grep -q '"google"' "$DATA/login_social.json" 2>/dev/null; then echo "Entrar com Gmail: LIGADO."; else echo "Entrar com Gmail: desligado (para ligar: LOGIN=1 bash instalar_servidor.sh)."; fi
