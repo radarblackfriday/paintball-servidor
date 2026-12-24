@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  31,
-    "texto":  "Armas novas: M40A3 e UZI, com skins COSMICAS",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_31.pck",
-    "size":  104424804,
-    "sha256":  "b35da27eb55ce85583cf063a03116b7d6a6ac3b2104831d71ce471e8445e19e6"
+    "n":  32,
+    "texto":  "FPS certo para cada tela, M40A3 mais pesada e aviso de fechamento",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_32.pck",
+    "size":  104427844,
+    "sha256":  "eef3838bdf2534c176bd2b850df7984057b05df5c5b8535163a0aee97a672bf4"
 }
