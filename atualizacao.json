@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  32,
-    "texto":  "FPS certo para cada tela, M40A3 mais pesada e aviso de fechamento",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_32.pck",
-    "size":  104427844,
-    "sha256":  "eef3838bdf2534c176bd2b850df7984057b05df5c5b8535163a0aee97a672bf4"
+    "n":  33,
+    "texto":  "MULTIPLATAFORMA: escolha na tela JOGAR se aceita cair com quem joga no PC.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_33.pck",
+    "size":  104436476,
+    "sha256":  "29b6cb91dfcb2e79a13182d04428bef43210ba67c49c925765913e9d273f4705"
 }
