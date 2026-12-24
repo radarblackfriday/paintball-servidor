@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  29,
-    "texto":  "CONTA SALVA: apagou o jogo ou trocou de celular? Entre com o mesmo apelido e senha e volta tudo.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_29.pck",
-    "size":  102868844,
-    "sha256":  "07cde8feb5d756c470f352ccf0ab1431f06efbdde26679ad6893f803d1f71669"
+    "n":  30,
+    "texto":  "Melhorias de movimento e desempenho",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_30.pck",
+    "size":  102897804,
+    "sha256":  "2cefb02b8d3af56e0e02ee7e0811b4005c915c2dd49e34464cd10d038f233cfe"
 }
