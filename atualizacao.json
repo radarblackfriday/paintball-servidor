@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  33,
-    "texto":  "MULTIPLATAFORMA: escolha na tela JOGAR se aceita cair com quem joga no PC.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_33.pck",
-    "size":  104436476,
-    "sha256":  "29b6cb91dfcb2e79a13182d04428bef43210ba67c49c925765913e9d273f4705"
+    "n":  34,
+    "texto":  "ANIMAÇÕES no botão de emoji, SAFIRA e nova sensibilidade",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_34.pck",
+    "size":  104517300,
+    "sha256":  "4ac082baeaff1ecc70a35ad234169330cff517e5aaa1836d2f185cb8fd51517f"
 }
