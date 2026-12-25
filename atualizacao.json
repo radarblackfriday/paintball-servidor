@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  36,
-    "texto":  "Mapa e modo novos: OPERAÇÃO BANDEIRA. 4 contra 4 ranqueado: suba na torre, gire a manivela e levante a bandeira.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_36.pck",
-    "size":  94224168,
-    "sha256":  "03f2dd55157f3258bb50bb0fd8f40a7b4cbd7d50acc4e11647783c72b2608c4d"
+    "n":  37,
+    "texto":  "Novo personagem KIRO, pacotes com muito mais diamantes pelo mesmo preço, e CEIFADORA e ESPECTRO saíram de venda (quem tem continua com eles).",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_37.pck",
+    "size":  101591668,
+    "sha256":  "cf232970b14503c923bd053c8e6d1c55935bc884db4902972edcf541d3f06b34"
 }
