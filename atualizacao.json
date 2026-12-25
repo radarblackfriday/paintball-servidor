@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  34,
-    "texto":  "ANIMAÇÕES no botão de emoji, SAFIRA e nova sensibilidade",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_34.pck",
-    "size":  104517300,
-    "sha256":  "4ac082baeaff1ecc70a35ad234169330cff517e5aaa1836d2f185cb8fd51517f"
+    "n":  35,
+    "texto":  "Escolha a sua mira: 11 desenhos, cores e tamanho. Recarregue deslizando. Movimentos novos no lobby.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_35.pck",
+    "size":  104535604,
+    "sha256":  "0069c72aeea74a4afe383efa25c964c926521fd2658e95a4d193a19edefa7616"
 }
