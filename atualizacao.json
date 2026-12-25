@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  38,
-    "texto":  "Atualizacao 38: menos fechamentos, menos travadinhas e menos memoria usada nas partidas compridas.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_38.pck",
-    "size":  101606332,
-    "sha256":  "0512134d1b5702d941aa16ab8ced8850a36373b50f18e6bef452f5508b850edd"
+    "n":  39,
+    "texto":  "Atualização 39: GUERREIRO grátis para resgatar, lobby novo com animações, Operação Bandeira mais firme e com regra nova, loja e granada em toda rodada, segurar para inclinar e fila que junta mais gente.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_39.pck",
+    "size":  101717996,
+    "sha256":  "c8c849779193bc6769cad10632fb447be57e2a973cc2bd636c99619a45f0b1fb"
 }
