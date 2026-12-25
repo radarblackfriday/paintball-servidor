@@ -149,7 +149,7 @@ Wants=network-online.target
 User=paintball
 WorkingDirectory=$DIR
 Environment=HOME=$DIR
-ExecStart=$GODOT_BIN --headless --path $DIR res://scenes/server.tscn -- --port 7777 --mm-port 7778 --map $MAPA --dom-port 7779 --dom-map $MAPA_DOM --team-size $TIME_DOM --elim-port 7781 --bomb-port 7780 --modes ctf,dom,elim,chaves --chaves-size 9 --contas $DATA/contas.json
+ExecStart=$GODOT_BIN --headless --path $DIR res://scenes/server.tscn -- --port 7777 --mm-port 7778 --map $MAPA --dom-port 7779 --dom-map $MAPA_DOM --team-size $TIME_DOM --elim-port 7781 --bomb-port 7780 --modes ctf,dom,elim --contas $DATA/contas.json
 Restart=always
 RestartSec=3
 
@@ -167,7 +167,7 @@ if command -v ufw >/dev/null 2>&1 && ufw status | grep -q "Status: active"; then
   ufw allow 7779/udp >/dev/null
   ufw allow 7781/udp >/dev/null
   ufw allow 7780/udp >/dev/null
-  ufw allow 7782:7841/udp >/dev/null      # partidas abertas na hora: salas com código, fila da Operação Chaves e salas extras
+  ufw allow 7782:7841/udp >/dev/null      # partidas abertas na hora: salas com código, Operação Bandeira e salas extras
 fi
 # algumas VPS (ex.: Oracle) vêm com regras de iptables bloqueando tudo: libera as portas do jogo
 if command -v iptables >/dev/null 2>&1; then
@@ -190,10 +190,10 @@ if systemctl is-active --quiet paintball; then
 else
   echo "O servidor não ligou. Veja o erro com:  journalctl -u paintball -n 50"
 fi
-echo "Sala personalizada: todos os mapas (Splatwar, Forest War, Campo Aberto; Base Tríplice na Operação Chaves)."
+echo "Sala personalizada: todos os mapas (Splatwar, Forest War, Campo Aberto, Natal e Operação Bandeira)."
 echo "Salas: CAPTURA DA BANDEIRA ($MAPA) na UDP 7777, DOMINAÇÃO ($MAPA_DOM, ${TIME_DOM}x${TIME_DOM}) na UDP 7779"
 echo "       e ELIMINAÇÃO EM EQUIPE (5x5, Splatwar Arena) na UDP 7781; CAMPEONATO (4x4, ranqueada, botão da base) na UDP 7780."
-echo "       OPERAÇÃO CHAVES 3v3v3 (Base Tríplice, partida rápida de 9, a ÚNICA que vale ranking): abre nas UDP 7782 a 7841."
+echo "       OPERAÇÃO BANDEIRA 4x4 (ranqueada): abre nas UDP 7782 a 7841."
 echo "       Salas com código (Partida Personalizada) e salas EXTRAS quando a partida rápida enche: até 60 partidas ao mesmo tempo, UDP 7782 a 7841."
 echo "Contas dos jogadores: $DATA/contas.json (as senhas não ficam salvas, só o resumo)."
 echo ""
