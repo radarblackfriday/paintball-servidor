@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  40,
-    "texto":  "Tiro escondido corrigido e acerto na cabeça de quem agacha",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_40.pck",
-    "size":  101759304,
-    "sha256":  "8e0064080000817e1d3276e3fd6e38aad1f0df3028d7670063f93e9c902a0011"
+    "n":  41,
+    "texto":  "Eliminado cai no chão e deslize mexendo a tela",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_41.pck",
+    "size":  101761448,
+    "sha256":  "efec9335b1e32effb7f9ba26027f3aeccd0a559e4bdf0af83ab05aa9c2a328f5"
 }
