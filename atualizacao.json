@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  41,
-    "texto":  "Eliminado cai no chão e deslize mexendo a tela",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_41.pck",
-    "size":  101761448,
-    "sha256":  "efec9335b1e32effb7f9ba26027f3aeccd0a559e4bdf0af83ab05aa9c2a328f5"
+    "n":  42,
+    "texto":  "Mapa novo na Operação Bandeira: Mata Fechada. Veja a vida dos parceiros na tela, venda a sua arma, compre arma para o colega e marque o lugar tocando no mapa.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_42.pck",
+    "size":  101856724,
+    "sha256":  "4f23b51fe10af5f21d01054cd444d81caf688c7e212e5ddec3c172ad773059f8"
 }
