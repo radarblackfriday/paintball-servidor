@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  42,
-    "texto":  "Mapa novo na Operação Bandeira: Mata Fechada. Veja a vida dos parceiros na tela, venda a sua arma, compre arma para o colega e marque o lugar tocando no mapa.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_42.pck",
-    "size":  101856724,
-    "sha256":  "4f23b51fe10af5f21d01054cd444d81caf688c7e212e5ddec3c172ad773059f8"
+    "n":  43,
+    "texto":  "PROGRAMA DE CRIADORES com selo de verificado (ouro, prata e bronze), MUNIÇÃO ILIMITADA no campo de treino e câmera no botão ATIRAR já ligada para contas novas.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_43.pck",
+    "size":  102108132,
+    "sha256":  "8faf8fce6c50b08f99c87e33d3ede51c2b1924a4c874b2638c1a13f9b47f8529"
 }
