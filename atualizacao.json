@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  45,
-    "texto":  "CONTA SEMPRE SALVA: nível, moedas, itens e HUD certos em qualquer celular em que você entrar. Atualize e abra o jogo com internet para guardar o seu progresso.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_45.pck",
-    "size":  102110116,
-    "sha256":  "e41b17201bf0c417e92e45451a6a2eb1a5c80a013804d63834afcebc8f4c582d"
+    "n":  46,
+    "texto":  "TROCAR SENHA na tela da conta: todos os outros celulares saem na hora. E a conta fica sempre salva, em qualquer celular. Atualize e abra o jogo com internet.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_46.pck",
+    "size":  102115012,
+    "sha256":  "ba541edef42649421fdc50305767a51e715118ab8b09b883980997de114e03b3"
 }
