@@ -140,6 +140,9 @@ chmod 755 /usr/local/bin/excluir
 # COMANDO "criar" (cria uma conta com apelido e senha): criar APELIDO
 printf '#!/bin/bash\nexec python3 %s/servidor/criar.py "$@"\n' "$DIR" > /usr/local/bin/criar
 chmod 755 /usr/local/bin/criar
+# COMANDO "skin" (libera uma skin para uma conta, sem cobrar): skin APELIDO
+printf '#!/bin/bash\nexec python3 %s/servidor/skin.py "$@"\n' "$DIR" > /usr/local/bin/skin
+chmod 755 /usr/local/bin/skin
 
 echo "== 4/5 Preparando os arquivos do jogo (pode levar 1-2 minutos)"
 sudo -u paintball HOME="$DIR" "$GODOT_BIN" --headless --path "$DIR" --import >/dev/null 2>&1 || true
@@ -208,6 +211,7 @@ echo "  esqueceu a senha: bash $DIR/servidor/acesso.sh senha APELIDO"
 echo "EXPULSAR ALGUEM:    expulsar APELIDO          (outros: expulsar perdoar APELIDO | expulsar lista)"
 echo "CRIAR UMA CONTA:    criar APELIDO"
 echo "EXCLUIR UMA CONTA:  excluir APELIDO           (outros: excluir desfazer APELIDO | excluir lista)"
+echo "LIBERAR SKIN:       skin APELIDO              (outros: skin tirar APELIDO | skin historico)"
 echo "ENVIAR DIAMANTES:   diamantes APELIDO 100     (outros: diamantes saldo APELIDO | diamantes historico)"
 if [ -f "$DATA/mercadopago.json" ]; then echo "Recarga de diamantes por PIX: LIGADA."; else echo "Recarga de diamantes por PIX: desligada (para ligar: MP=1 bash instalar_servidor.sh)."; fi
 if grep -q '"google"' "$DATA/login_social.json" 2>/dev/null; then echo "Entrar com Gmail: LIGADO."; else echo "Entrar com Gmail: desligado (para ligar: LOGIN=1 bash instalar_servidor.sh)."; fi
