@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  50,
-    "texto":  "Mata-Mata: a vida volta sozinha fora do confronto",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_50.pck",
-    "size":  102202268,
-    "sha256":  "7a7c87c05174d1773229a80fbdcc2bf65baec94e63d5ee2419f70476f3dceb2f"
+    "n":  51,
+    "texto":  "NEKO, a M4 - SOMBRA REAL com kill feed exclusivo e o COMBO SOMBRA REAL por 3 dias.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_51.pck",
+    "size":  102375308,
+    "sha256":  "bc6ed8bb906c0f9c88574f79abadb93925ad80c75aac5594b5443b246db2d229"
 }
