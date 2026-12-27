@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  43,
-    "texto":  "PROGRAMA DE CRIADORES com selo de verificado (ouro, prata e bronze), MUNIÇÃO ILIMITADA no campo de treino e câmera no botão ATIRAR já ligada para contas novas.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_43.pck",
-    "size":  102108132,
-    "sha256":  "8faf8fce6c50b08f99c87e33d3ede51c2b1924a4c874b2638c1a13f9b47f8529"
+    "n":  44,
+    "texto":  "CONTA SEMPRE SALVA: o progresso agora vai para a sua conta toda vez que você abre o jogo. Atualize e abra o jogo com internet para guardar nível, moedas e itens.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_44.pck",
+    "size":  102109828,
+    "sha256":  "6690418c46de028964967454b7048cbf2c73894be17d3674880f93c435021a3c"
 }
