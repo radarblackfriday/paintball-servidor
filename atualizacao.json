@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  47,
-    "texto":  "Modo novo: MATA-MATA na Fábrica Abandonada, 4 contra 4, com baús de munição e troca de arma na partida",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_47.pck",
+    "n":  48,
+    "texto":  "Melhorias e ajustes no jogo",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_48.pck",
     "size":  102203580,
-    "sha256":  "035e2bed90950b469c97f81549df7d38d07d03f6635c20d834cd28108ddaff9d"
+    "sha256":  "217356fe603d8907f949590f2e57ef6e07afa539975b1d0af8e55356fab82f31"
 }
