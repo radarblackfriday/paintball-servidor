@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  49,
-    "texto":  "Melhorias e ajustes no jogo",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_49.pck",
-    "size":  102201340,
-    "sha256":  "2955ef50ef5d262b5f2f3e132e43d39eafa826abd6c0adc16bf0933db8cea27d"
+    "n":  50,
+    "texto":  "Mata-Mata: a vida volta sozinha fora do confronto",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_50.pck",
+    "size":  102202268,
+    "sha256":  "7a7c87c05174d1773229a80fbdcc2bf65baec94e63d5ee2419f70476f3dceb2f"
 }
