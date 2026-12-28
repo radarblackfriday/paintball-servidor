@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  52,
-    "texto":  "Conexão melhor em redes que bloqueiam o jogo.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_52.pck",
-    "size":  102377484,
-    "sha256":  "b1a32eda5c6c28a4892d566ceea5b55c5c76f9ded10502b3079ba8da7ac2a50b"
+    "n":  53,
+    "texto":  "Arma nova CS3 de graca, skin CS3 - PHANTOM EMPEROR, roleta nova, pular janelas, dano somado e cla de 18",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_53.pck",
+    "size":  103571040,
+    "sha256":  "2ed464d3b3e1c7829bf647bbeb69387bde00e8d7fcfc8f7bd06d2a35d300ada3"
 }
