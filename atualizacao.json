@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  51,
-    "texto":  "NEKO, a M4 - SOMBRA REAL com kill feed exclusivo e o COMBO SOMBRA REAL por 3 dias.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_51.pck",
-    "size":  102375308,
-    "sha256":  "bc6ed8bb906c0f9c88574f79abadb93925ad80c75aac5594b5443b246db2d229"
+    "n":  52,
+    "texto":  "Conexão melhor em redes que bloqueiam o jogo.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_52.pck",
+    "size":  102377484,
+    "sha256":  "b1a32eda5c6c28a4892d566ceea5b55c5c76f9ded10502b3079ba8da7ac2a50b"
 }
