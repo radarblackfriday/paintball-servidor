@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  57,
-    "texto":  "DEUSA CÓSMICA agora é skin da LULI: em PERSONAGENS, toque na LULI e escolha a skin ULTRA, por 600 diamantes.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_57.pck",
-    "size":  104142644,
-    "sha256":  "1feff3154bd3731108c26cb5811b716a6f4119daae0d2238983961f3adee787e"
+    "n":  58,
+    "texto":  "FPS mais firme: os outros jogadores pesam menos para o celular, e o jogo não baixa mais o FPS à toa.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_58.pck",
+    "size":  104138516,
+    "sha256":  "e604c952c6e6ced6d666fd9b7772c490926855fdfdebd69204ff8ab01a5b2610"
 }
