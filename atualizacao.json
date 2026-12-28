@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  54,
-    "texto":  "Menos fechamentos ao entrar e sair da partida, e o botao voltar nao fecha mais o jogo",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_54.pck",
-    "size":  103574208,
-    "sha256":  "4f8ec588b224acde4183757a3d3d1b7bea6292d298a65da88a1940b282995166"
+    "n":  55,
+    "texto":  "Melhorias internas e correcoes",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_55.pck",
+    "size":  104105648,
+    "sha256":  "dc86944d56d70d245fa0ca21271d5296afe03c612eeb5a79a6394636f0101507"
 }
