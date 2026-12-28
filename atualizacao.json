@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  53,
-    "texto":  "Arma nova CS3 de graca, skin CS3 - PHANTOM EMPEROR, roleta nova, pular janelas, dano somado e cla de 18",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_53.pck",
-    "size":  103571040,
-    "sha256":  "2ed464d3b3e1c7829bf647bbeb69387bde00e8d7fcfc8f7bd06d2a35d300ada3"
+    "n":  54,
+    "texto":  "Menos fechamentos ao entrar e sair da partida, e o botao voltar nao fecha mais o jogo",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_54.pck",
+    "size":  103574208,
+    "sha256":  "4f8ec588b224acde4183757a3d3d1b7bea6292d298a65da88a1940b282995166"
 }
