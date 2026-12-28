@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  56,
-    "texto":  "DEUSA CÓSMICA: a primeira personagem ULTRA, a forma cósmica da LULI, com arco de cristais, tranças compridas e capa de energia. Na loja por 600 diamantes.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_56.pck",
-    "size":  104140340,
-    "sha256":  "10e0cef0c7253f1d6a0afccc4103c6fdacec5c3f011f64d974035b18eae2b717"
+    "n":  57,
+    "texto":  "DEUSA CÓSMICA agora é skin da LULI: em PERSONAGENS, toque na LULI e escolha a skin ULTRA, por 600 diamantes.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_57.pck",
+    "size":  104142644,
+    "sha256":  "1feff3154bd3731108c26cb5811b716a6f4119daae0d2238983961f3adee787e"
 }
