@@ -158,7 +158,9 @@ Wants=network-online.target
 User=paintball
 WorkingDirectory=$DIR
 Environment=HOME=$DIR
-ExecStart=$GODOT_BIN --headless --path $DIR res://scenes/server.tscn -- --port 7777 --mm-port 7778 --map $MAPA --dom-port 7779 --dom-map $MAPA_DOM --team-size $TIME_DOM --elim-port 7781 --bomb-port 7780 --modes ctf,dom,elim --contas $DATA/contas.json
+ExecStart=$GODOT_BIN --headless --path $DIR res://scenes/server.tscn -- --port 7777 --mm-port 7778 --mm-alt 443 --map $MAPA --dom-port 7779 --dom-map $MAPA_DOM --team-size $TIME_DOM --elim-port 7781 --bomb-port 7780 --modes ctf,dom,elim --contas $DATA/contas.json
+# a entrada reserva usa a porta 443 (abaixo de 1024): so esta permissao, sem virar root
+AmbientCapabilities=CAP_NET_BIND_SERVICE
 Restart=always
 RestartSec=3
 
@@ -173,6 +175,7 @@ systemctl restart paintball
 if command -v ufw >/dev/null 2>&1 && ufw status | grep -q "Status: active"; then
   ufw allow 7777/udp >/dev/null
   ufw allow 7778/tcp >/dev/null
+  ufw allow 443/tcp >/dev/null           # entrada reserva do login/lobby
   ufw allow 7779/udp >/dev/null
   ufw allow 7781/udp >/dev/null
   ufw allow 7780/udp >/dev/null
@@ -182,6 +185,7 @@ fi
 if command -v iptables >/dev/null 2>&1; then
   iptables -C INPUT -p udp --dport 7777 -j ACCEPT 2>/dev/null || iptables -I INPUT -p udp --dport 7777 -j ACCEPT
   iptables -C INPUT -p tcp --dport 7778 -j ACCEPT 2>/dev/null || iptables -I INPUT -p tcp --dport 7778 -j ACCEPT
+  iptables -C INPUT -p tcp --dport 443 -j ACCEPT 2>/dev/null || iptables -I INPUT -p tcp --dport 443 -j ACCEPT
   iptables -C INPUT -p udp --dport 7779 -j ACCEPT 2>/dev/null || iptables -I INPUT -p udp --dport 7779 -j ACCEPT
   iptables -C INPUT -p udp --dport 7781 -j ACCEPT 2>/dev/null || iptables -I INPUT -p udp --dport 7781 -j ACCEPT
   iptables -C INPUT -p udp --dport 7780 -j ACCEPT 2>/dev/null || iptables -I INPUT -p udp --dport 7780 -j ACCEPT
@@ -195,6 +199,7 @@ echo ""
 if systemctl is-active --quiet paintball; then
   echo "PRONTO! Servidor ligado."
   echo "No jogo: Configurações > Online > endereço:  ws://$IP:7778"
+  journalctl -u paintball -n 80 --no-pager | grep -i "entrada reserva" | tail -1 || true
   echo "Ver o que está acontecendo:   journalctl -u paintball -f"
 else
   echo "O servidor não ligou. Veja o erro com:  journalctl -u paintball -n 50"
