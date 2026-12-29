@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  60,
-    "texto":  "Mata-Mata ranqueado, colete 100, estilos de cor, movimento mais liso, numero de dano menor e mais protecao contra fechamentos",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_60.pck",
-    "size":  104581272,
-    "sha256":  "a7fe9ff348c3360dab05bb040cc351da870d854483e9dd6080baa3ea95d9d9ae"
+    "n":  61,
+    "texto":  "Correcoes e otimizacoes",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_61.pck",
+    "size":  104686860,
+    "sha256":  "da925475337074993b1f3d6ce71e67b7e63b0ea8d1cef785e23053f826911a8b"
 }
