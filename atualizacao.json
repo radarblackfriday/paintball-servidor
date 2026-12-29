@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  66,
+    "n":  67,
     "texto":  "Pequenos ajustes e correcoes no jogo.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_66.pck",
-    "size":  87981520,
-    "sha256":  "0851a9a9ae517a2106e061c82ab4f86e4d57f76c95b1547ba5f33f2e1113da1d"
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_67.pck",
+    "size":  88752624,
+    "sha256":  "be99b8610d9be65235ef8ca7308295152a45f4665b30ab5c452f2ddbd4586fa9"
 }
