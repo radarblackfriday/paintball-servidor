@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  59,
-    "texto":  "NATH de graca por missao, trocar de arma quando eliminado, mural dos clas, todas as armas no ranking, deitar atirando, recarga que nao cancela e selo de criador no kill feed.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_59.pck",
-    "size":  104569360,
-    "sha256":  "aeae93bc19454afd4fd0d134021f3bea63d09ef2f292f24720a9ec72dde7aaf0"
+    "n":  60,
+    "texto":  "Mata-Mata ranqueado, colete 100, estilos de cor, movimento mais liso, numero de dano menor e mais protecao contra fechamentos",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_60.pck",
+    "size":  104581272,
+    "sha256":  "a7fe9ff348c3360dab05bb040cc351da870d854483e9dd6080baa3ea95d9d9ae"
 }
