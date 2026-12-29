@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  62,
-    "texto":  "Jogo mais leve: mapas que nao eram mais usados sairam",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_62.pck",
-    "size":  86946344,
-    "sha256":  "0fbc7d241f5b3c82d354cde3ee2baed17981834ac0428bc16be987796f29936c"
+    "n":  63,
+    "texto":  "120 FPS liberado em todo celular com tela de 120 Hz e passos dos adversarios em todos os modos.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_63.pck",
+    "size":  87048956,
+    "sha256":  "5dde18a4f208a82ef6be30202ca6489a0bce2bdcdf0162db4dfa03f01fcf903e"
 }
