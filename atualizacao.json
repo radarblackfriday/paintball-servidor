@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  64,
-    "texto":  "FPS mais alto na partida, em todos os modos, e o rastro da bolinha nao risca mais a tela.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_64.pck",
-    "size":  87052348,
-    "sha256":  "2182bfe5aa663d914de568b18fff74b277ce9891847df545acc6e717a62dcc5f"
+    "n":  65,
+    "texto":  "Melhorias internas e pequenos ajustes no jogo.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_65.pck",
+    "size":  87981264,
+    "sha256":  "d8947802512e89c7c0152060d46f8a55a9ce5f550550b1b6a027b28d6b544b23"
 }
