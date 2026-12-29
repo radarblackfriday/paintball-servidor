@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  58,
-    "texto":  "FPS mais firme: os outros jogadores pesam menos para o celular, e o jogo não baixa mais o FPS à toa.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_58.pck",
-    "size":  104138516,
-    "sha256":  "e604c952c6e6ced6d666fd9b7772c490926855fdfdebd69204ff8ab01a5b2610"
+    "n":  59,
+    "texto":  "NATH de graca por missao, trocar de arma quando eliminado, mural dos clas, todas as armas no ranking, deitar atirando, recarga que nao cancela e selo de criador no kill feed.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_59.pck",
+    "size":  104569360,
+    "sha256":  "aeae93bc19454afd4fd0d134021f3bea63d09ef2f292f24720a9ec72dde7aaf0"
 }
