@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  69,
+    "n":  70,
     "texto":  "Ajustes internos.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_69.pck",
-    "size":  88938240,
-    "sha256":  "bb63ed05298bfd7ee4907a7b41b938287518a9467ad664346953d3dc450120c1"
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_70.pck",
+    "size":  88940768,
+    "sha256":  "c014c7838ac2e1779c3fd053d3c6ec5164ff0ce4df602304b3d38696e2fcd59d"
 }
