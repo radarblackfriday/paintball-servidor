@@ -164,6 +164,8 @@ Environment=HOME=$DIR
 ExecStart=$GODOT_BIN --headless --path $DIR res://scenes/server.tscn -- --port 7777 --mm-port 7778 --mm-alt 443 --map $MAPA --dom-port 7779 --dom-map $MAPA_DOM --team-size $TIME_DOM --elim-port 7781 --bomb-port 7780 --modes ctf,dom,elim --contas $DATA/contas.json
 # a entrada reserva usa a porta 443 (abaixo de 1024): so esta permissao, sem virar root
 AmbientCapabilities=CAP_NET_BIND_SERVICE
+# muitos celulares conectados ao mesmo tempo (o padrao do Linux e 1024 arquivos/conexoes)
+LimitNOFILE=65536
 Restart=always
 RestartSec=3
 
