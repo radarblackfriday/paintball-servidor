@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  68,
-    "texto":  "Mapas novos PRAIA GRANDE e CAMPO DE TINTA, RANQUEADA ALEATORIA com uma fila so e 120 FPS para todos.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_68.pck",
-    "size":  88937280,
-    "sha256":  "209689e3ef90f7514edbf3a951d19fd3dd9db3c5fc5d7fcc8fa917d969d83151"
+    "n":  69,
+    "texto":  "Ajustes internos.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_69.pck",
+    "size":  88938240,
+    "sha256":  "bb63ed05298bfd7ee4907a7b41b938287518a9467ad664346953d3dc450120c1"
 }
