@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  72,
-    "texto":  "Brinquedo novo na loja: BATE-BATE COROA ROXA.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_72.pck",
-    "size":  89563948,
-    "sha256":  "552edda1d2f2eac9e10c1d7567873c203dd51ce878b4825db6ba92b91d7a4ee8"
+    "n":  73,
+    "texto":  "A temporada ganhou reforço: chegaram o LUKE, o SKENY CÓSMICO (ULTRA, com aura azul) e o NEKO ONI! Agora dá para guardar 3 HUDs diferentes e trocar na hora. Movimentos mais lisos e correção de fechamentos ao entrar em outra partida.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_73.pck",
+    "size":  89647948,
+    "sha256":  "20bf3ab94c1bfe20a3d6b4791bddc6645bce596613f63307bc8b07b89e6d7eaa"
 }
