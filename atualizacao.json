@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  77,
-    "texto":  "Com o BASTÃO ou o BATE-BATE na mão, a arma não volta mais sozinha: toque no botão da arma para voltar. Todo mundo precisa desta atualização para jogar online.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_77.pck",
-    "size":  91572812,
-    "sha256":  "34c7f561c88d0a650afabb6f7ca28ab88e269d04efa6339139501ef6038ee0d8"
+    "n":  78,
+    "texto":  "Agora uma mancha vermelha mostra de onde vem o tiro, os bots enfrentam você, a sombra liga e desliga em qualquer gráfico e o jogo ficou mais leve com muita gente.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_78.pck",
+    "size":  93412400,
+    "sha256":  "6bcb1ed1d9212208b3ec788b0b7fc5dd73284d536d20a49a93deceec7eb93c08"
 }
