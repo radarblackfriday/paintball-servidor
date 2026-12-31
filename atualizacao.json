@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  76,
-    "texto":  "A CAPTURA DA BANDEIRA agora soma os pontos da patente! MIRAS para equipar de graça em ARMAS: RED DOT ou 3x, também na AUG A3. O BATE-BATE não fecha mais o jogo, e a corrida na partida voltou ao normal.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_76.pck",
-    "size":  91574704,
-    "sha256":  "0f4275d267cc3c48cd6a5e1d961a744eb3a2f1cd99d03786334ca1d4d067883d"
+    "n":  77,
+    "texto":  "Com o BASTÃO ou o BATE-BATE na mão, a arma não volta mais sozinha: toque no botão da arma para voltar. Todo mundo precisa desta atualização para jogar online.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_77.pck",
+    "size":  91572812,
+    "sha256":  "34c7f561c88d0a650afabb6f7ca28ab88e269d04efa6339139501ef6038ee0d8"
 }
