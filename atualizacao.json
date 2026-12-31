@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  71,
-    "texto":  "Ajustes internos.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_71.pck",
-    "size":  88945184,
-    "sha256":  "b5ec6f362d8a4e4b24a573517b2415960941c20a1e24c00603725d620cdb7486"
+    "n":  72,
+    "texto":  "Brinquedo novo na loja: BATE-BATE COROA ROXA.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_72.pck",
+    "size":  89563948,
+    "sha256":  "552edda1d2f2eac9e10c1d7567873c203dd51ce878b4825db6ba92b91d7a4ee8"
 }
