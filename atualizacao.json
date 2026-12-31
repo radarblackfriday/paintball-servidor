@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  78,
-    "texto":  "Agora uma mancha vermelha mostra de onde vem o tiro, os bots enfrentam você, a sombra liga e desliga em qualquer gráfico e o jogo ficou mais leve com muita gente.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_78.pck",
-    "size":  93412400,
-    "sha256":  "6bcb1ed1d9212208b3ec788b0b7fc5dd73284d536d20a49a93deceec7eb93c08"
+    "n":  79,
+    "texto":  "A lente da mira e o cenário em volta agora têm o mesmo zoom, a mira 3x aproxima um pouco menos e o pulo não passa mais por cima de caixotes no meio do tiroteio.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_79.pck",
+    "size":  93414320,
+    "sha256":  "33641eb1616972dc8d5a5fe06971380704b28513e6465d0d1c0dcfdb56e77d56"
 }
