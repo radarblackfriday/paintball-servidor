@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  73,
-    "texto":  "A temporada ganhou reforço: chegaram o LUKE, o SKENY CÓSMICO (ULTRA, com aura azul) e o NEKO ONI! Agora dá para guardar 3 HUDs diferentes e trocar na hora. Movimentos mais lisos e correção de fechamentos ao entrar em outra partida.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_73.pck",
-    "size":  89647948,
-    "sha256":  "20bf3ab94c1bfe20a3d6b4791bddc6645bce596613f63307bc8b07b89e6d7eaa"
+    "n":  74,
+    "texto":  "AUG A3 de graça com LUNETA 3x, e a skin LEÃO DOURADO na loja! Todos os personagens com pegada tática nova, BASTÃO BANANA, e o bastão e o bate-bate agora ficam na mão até deslizando, pulando e deitando.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_74.pck",
+    "size":  91286528,
+    "sha256":  "5a93d0b3b8fb14a4c874167f032775d9f10e4ba71f47e161ed0e2dd96e976cda"
 }
