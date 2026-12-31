@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  75,
-    "texto":  "AUG A3 mais forte, com 28 de dano, e KILL FEED do leão para quem tem a LEÃO DOURADO! PC e celular jogam juntos, a BANDEIRA vale patente, bots que jogam de verdade e BATE-BATE por 100 diamantes ou de graça por missão.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_75.pck",
-    "size":  91467968,
-    "sha256":  "a538ef8fdc3fe3857524740a331f25e975c7f6f91a1d326e5699e15ced29f2e5"
+    "n":  76,
+    "texto":  "A CAPTURA DA BANDEIRA agora soma os pontos da patente! MIRAS para equipar de graça em ARMAS: RED DOT ou 3x, também na AUG A3. O BATE-BATE não fecha mais o jogo, e a corrida na partida voltou ao normal.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_76.pck",
+    "size":  91574704,
+    "sha256":  "0f4275d267cc3c48cd6a5e1d961a744eb3a2f1cd99d03786334ca1d4d067883d"
 }
