@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  80,
-    "texto":  "Evento OPERAÇÃO 2027: chame amigos e ganhe a SUZY e o PEDRO, e 500 diamantes com a VIPER. PASSE DE BATALHA novo, cinco personagens na loja, lobby novo, Desert Eagle de graça, roleta renovada e temporada nova com duas skins para o TOP 5.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_80.pck",
-    "size":  98220412,
-    "sha256":  "1a9d4b450c0a0cf3adf55f3486c7167df694c99aa323e5036706dbd518e220c4"
+    "n":  81,
+    "texto":  "A mira abre lisa, sem travadinha. O FPS não fica mais preso em 60 nem sobe sozinho. Conexão mais rápida, mapas sem piscar, rosto dos personagens firme, kill feed ajustável no PC e convite mais fácil na OPERAÇÃO 2027.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_81.pck",
+    "size":  98415276,
+    "sha256":  "1da98c4cb21df7095ee9733a6898d6eeb5d1f0894d1fbc5f7108c823086d2aeb"
 }
