@@ -143,6 +143,9 @@ chmod 755 /usr/local/bin/criar
 # COMANDO "skin" (libera uma skin para uma conta, sem cobrar): skin APELIDO
 printf '#!/bin/bash\nexec python3 %s/servidor/skin.py "$@"\n' "$DIR" > /usr/local/bin/skin
 chmod 755 /usr/local/bin/skin
+# COMANDO "passe" (libera o passe inteiro para uma conta, sem cobrar): passe APELIDO
+printf '#!/bin/bash\nexec python3 %s/servidor/passe.py "$@"\n' "$DIR" > /usr/local/bin/passe
+chmod 755 /usr/local/bin/passe
 # COMANDO "visao" (libera a aba VISAO para uma conta): visao APELIDO
 printf '#!/bin/bash\nexec python3 %s/servidor/visao.py "$@"\n' "$DIR" > /usr/local/bin/visao
 chmod 755 /usr/local/bin/visao
