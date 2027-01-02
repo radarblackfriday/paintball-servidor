@@ -3,9 +3,9 @@
     "apk_url":  "",
     "apk_obrigatorio":  false,
     "base":  61,
-    "n":  81,
-    "texto":  "A mira abre lisa, sem travadinha. O FPS não fica mais preso em 60 nem sobe sozinho. Conexão mais rápida, mapas sem piscar, rosto dos personagens firme, kill feed ajustável no PC e convite mais fácil na OPERAÇÃO 2027.",
-    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_81.pck",
-    "size":  98415276,
-    "sha256":  "1da98c4cb21df7095ee9733a6898d6eeb5d1f0894d1fbc5f7108c823086d2aeb"
+    "n":  82,
+    "texto":  "A terceira pessoa voltou: câmera atrás do personagem e mira padrão na tela. As miras de equipar saíram e cada arma voltou ao original.",
+    "url":  "https://raw.githubusercontent.com/radarblackfriday/paintball-servidor/main/atualizacao_v61_82.pck",
+    "size":  98425032,
+    "sha256":  "b4e09cd4778fb416a98d6bc08b338b7995ee2442ef5c5d431ee12745c8eee16f"
 }
